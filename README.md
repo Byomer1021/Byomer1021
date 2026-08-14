@@ -25,34 +25,32 @@ Restoranlar için çok kiracılı (multi-tenant) SaaS POS sistemi. Tek backend, 
 </td>
 <td width="50%" valign="top">
 
-**🔒 [Proje adı]** `🔒 Private`
-[Kısa açıklama — ne yapıyor, kimin için.]
+**🎬 YKS Shorties** `🔒 Private`
+YKS (üniversite sınavı) hazırlığı için AI destekli, kısa video ("reels/shorts" formatında) içerik üreten uygulama.
 
-- [Teknoloji 1]
-- [Teknoloji 2]
-- [Öne çıkan bir özellik]
+- .NET backend — Clean Architecture (API / Business / Core / DataAccess)
+- React Native (Expo) mobil uygulama
+- Python tabanlı video üretim motoru
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**🔒 [Proje adı]** `🔒 Private`
-[Kısa açıklama — ne yapıyor, kimin için.]
+**📘 KPSS Shorties** `🔒 Private`
+Aynı "Shorties" mimarisinin KPSS sınavına uyarlanmış hâli — aynı ekosistemin ikinci ayağı.
 
-- [Teknoloji 1]
-- [Teknoloji 2]
-- [Öne çıkan bir özellik]
+- .NET backend, React Native (Expo) mobil
+- Python video üretim motoru + web paneli
 
 </td>
 <td width="50%" valign="top">
 
-**🔒 [Proje adı]** `🔒 Private`
-[Kısa açıklama — ne yapıyor, kimin için.]
+**🎓 ALES Shorties** `🚧 Geliştiriliyor`
+Shorties ekosisteminin üçüncü ayağı, ALES sınavına yönelik — henüz repo push edilmedi.
 
-- [Teknoloji 1]
-- [Teknoloji 2]
-- [Öne çıkan bir özellik]
+- Aynı .NET + React Native + Python mimarisi
+- Yakında
 
 </td>
 </tr>
