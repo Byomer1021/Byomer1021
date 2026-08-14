@@ -69,11 +69,3 @@ Shorties ekosisteminin üçüncü ayağı, ALES sınavına yönelik — henüz r
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
-
----
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Byomer1021&show_icons=true&hide_title=true&count_private=true&theme=default)
-
-</div>
