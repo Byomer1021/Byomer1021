@@ -4,11 +4,90 @@
 
 Yazılım geliştiriyorum — bazı işler herkese açık, bazıları henüz kapıda "private" yazan bir tabelayla duruyor.
 
+**[omercanatli.com](https://omercanatli.com)** · Bilgisayar Mühendisliği, Gebze Teknik Üniversitesi
+
 </div>
 
 ---
 
-### 🚀 Öne çıkan projeler
+### 🔎 Koduna bakabileceklerin
+
+Altısının da kodu, ölçümleri ve nerede kırıldığı açık. Her birinin ayrıntılı yazısı [sitede](https://omercanatli.com/projects/).
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**⚙️ [payflow](https://github.com/Byomer1021/payflow)**
+Abonelik faturalandırması için bir programlama dili. Elle yazılmış lexer, özyinelemeli inişli ayrıştırıcı, tip denetleyicisi ve yorumlayıcı — saf Python, sıfır bağımlılık.
+
+- Para birimi tipin içinde: `9.99 USD + 2.50 EUR` derlenmiyor
+- `split` operatörü, her adımda bankacı yuvarlaması
+- [Tarayıcıda çalışıyor](https://omercanatli.com/projects/payflow/) — Pyodide ile, gerçek yorumlayıcı
+- 50 test
+
+</td>
+<td width="50%" valign="top">
+
+**🖥️ [cse331-computer-organization](https://github.com/Byomer1021/cse331-computer-organization)**
+Assembly ile yazılmış bir MIPS programı ve onu çalıştırmak için kapılardan kurulmuş işlemci.
+
+- Tek çevrimli MIPS32 işlemci, 36 tamsayı komutu
+- Kapı seviyesi datapath: 32-bit toplayıcı = 32 zincirli tam toplayıcı
+- Sıralı çarpan (FSMD)
+- 370 kendi kendini denetleyen kontrol
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🚗 [otonomarac](https://github.com/Byomer1021/otonomarac)**
+Tek ileri bakan kameradan sürüş sahnesi algısı ve canlı kuşbakışı harita.
+
+- Tespit (YOLO), takip (ByteTrack), tek kameradan derinlik (Depth Anything V2)
+- Sürülebilir alan segmentasyonu, zemin düzlemi homografisi, çarpışmaya kalan süre
+- [Hugging Face Spaces'te canlı demo](https://huggingface.co/spaces/byomer1021/otonomarac)
+
+</td>
+<td width="50%" valign="top">
+
+**🅿️ [plakatanima](https://github.com/Byomer1021/plakatanima)**
+Türk plakası tanıma, uçtan uca ölçülmüş.
+
+- 34 plakanın 18'i tam otomatik okunuyor — sayının ikisini de yazıyorum
+- 272 etiketli gerçek plakaya göre kalibre edilmiş sentetik üreteç
+- C++'ta kısıtlı beam search, T4'te TensorRT FP16 (24.7×)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**🚦 [trafikisaret](https://github.com/Byomer1021/trafikisaret)**
+Kendi dashcam kayıtlarımdan sıfırdan etiketlediğim Türk trafik işareti veri seti ve üzerinde eğitilmiş iki aşamalı model.
+
+- 787 karede elle etiketlenmiş 717 kutu — gündüz, yağmur, gece
+- Sınıf-bağımsız dedektör + 14 sınıflı sınıflandırıcı, test duyarlığı 0.953
+- Gece performansı zayıf ve demoda bilerek duruyor
+
+</td>
+<td width="50%" valign="top">
+
+**🗽 [smart-city-traffic-analysis](https://github.com/Byomer1021/smart-city-traffic-analysis)**
+38,3 milyon New York taksi yolculuğu tek bir graph olarak.
+
+- PageRank, Louvain toplulukları, düğüm çıkarma simülasyonu
+- JFK çıkınca ağ tek parçadan **on altı** parçaya bölünüyor
+- PySpark + GraphFrames, tüm pipeline 40.7 sn
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🚀 Gerçek kullanıcısı olan ürünler
 
 <table>
 <tr>
@@ -25,12 +104,13 @@ Restoranlar için çok kiracılı (multi-tenant) SaaS POS sistemi. Tek backend, 
 </td>
 <td width="50%" valign="top">
 
-**🎬 YKS Shorties** `🔒 Private`
+**🎬 YKS Shorties** `🔒 Private` · `📱 App Store & Google Play`
 YKS (üniversite sınavı) hazırlığı için AI destekli, kısa video ("reels/shorts" formatında) içerik üreten uygulama.
 
 - .NET backend — Clean Architecture (API / Business / Core / DataAccess)
 - React Native (Expo) mobil uygulama
 - Python tabanlı video üretim motoru
+- v2 canlı, RevenueCat ile abonelik
 
 </td>
 </tr>
@@ -69,3 +149,17 @@ Shorties ekosisteminin üçüncü ayağı, ALES sınavına yönelik — henüz r
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Verilog](https://img.shields.io/badge/Verilog-1A1A1A?style=flat-square&logo=verilog&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+---
+
+<div align="center">
+
+Projelerin ayrıntılı yazıları, ölçümleri ve nerede kırıldıkları:
+**[omercanatli.com](https://omercanatli.com)**
+
+</div>
