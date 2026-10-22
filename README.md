@@ -12,9 +12,32 @@ Yazılım geliştiriyorum — bazı işler herkese açık, bazıları henüz kap
 
 ### 🔎 Koduna bakabileceklerin
 
-Altısının da kodu, ölçümleri ve nerede kırıldığı açık. Her birinin ayrıntılı yazısı [sitede](https://omercanatli.com/projects/).
+Sekizinin de kodu, ölçümleri ve nerede kırıldığı açık. Her birinin ayrıntılı yazısı [sitede](https://omercanatli.com/projects/).
 
 <table>
+<tr>
+<td width="50%" valign="top">
+
+**♿ [ada-llm-gnn](https://github.com/Byomer1021/ada-llm-gnn)**
+IFC binalarda tekerlekli sandalye erişilebilirliği (2010 ADA): etiketli veriyi bir LLM üretiyor, üç GNN ajanı denetliyor.
+
+- Üretimi LoRA ile eğitilen Qwen2.5-7B devraldı: eğitilmemişken %4, sonra %81 geçerli bina
+- Görülmemiş 336 binada bina kararı macro F1 0.938
+- Değerlerin %30'u silinince 225 erişilemez binadan 3'ü kaçıyor
+- Gerçek IFC'lerde karar henüz doğrulanmadı — [IEEE formatında makale](https://github.com/Byomer1021/ada-llm-gnn/blob/main/docs/paper/main.pdf)
+
+</td>
+<td width="50%" valign="top">
+
+**📐 [floorplan-parser](https://github.com/Byomer1021/floorplan-parser)**
+Raster kat planından duvar, kapı, pencere, oda ve oda–kapı grafı — yalnız klasik görüntü işleme, sinir ağı yok.
+
+- Morfoloji, Hough doğruları, çeyrek yay kapı şablonu, watershed
+- Ayrılmış test kümesinde bir kez ölçüldü: duvar IoU 0.913, kapı F1 0.904
+- Oda F1 0.770 — yalnız etiketlemede ayrılan, arasında duvar olmayan odaları bulamıyor
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
