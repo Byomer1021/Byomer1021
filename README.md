@@ -19,12 +19,12 @@ Sekizinin de kodu, ölçümleri ve nerede kırıldığı açık. Her birinin ayr
 <td width="50%" valign="top">
 
 **♿ [ada-llm-gnn](https://github.com/Byomer1021/ada-llm-gnn)**
-IFC binalarda tekerlekli sandalye erişilebilirliği (2010 ADA): etiketli veriyi bir LLM üretiyor, üç GNN ajanı denetliyor.
+IFC binalarda tekerlekli sandalye erişilebilirliği (2010 ADA): etiketli veriyi bir LLM ve bir çizim kodu üretiyor, üç GNN ajanı denetliyor.
 
-- Üretimi LoRA ile eğitilen Qwen2.5-7B devraldı: eğitilmemişken %4, sonra %81 geçerli bina
-- Görülmemiş 336 binada bina kararı macro F1 0.938
-- Değerlerin %30'u silinince 225 erişilemez binadan 3'ü kaçıyor
-- Gerçek IFC'lerde karar henüz doğrulanmadı — [IEEE formatında makale](https://github.com/Byomer1021/ada-llm-gnn/blob/main/docs/paper/main.pdf)
+- 2 odadan 20 odaya kadar her boyda bina kararı macro F1 en az 0,987. İlk sürüm 20 odada 0,390'dı
+- Ajanlara hiçbir ADA sınırı söylenmedi, hepsini en çok 6 mm hatayla kendileri buldu
+- Dosyada olmayan değeri uydurmuyor, "denetlenmedi" diyor
+- Gerçek IFC'lerde karar henüz doğrulanmadı. [IEEE formatındaki makale](https://github.com/Byomer1021/ada-llm-gnn/blob/main/docs/paper/main.pdf) ilk sürümü anlatıyor
 
 </td>
 <td width="50%" valign="top">
@@ -33,8 +33,8 @@ IFC binalarda tekerlekli sandalye erişilebilirliği (2010 ADA): etiketli veriyi
 Raster kat planından duvar, kapı, pencere, oda ve oda–kapı grafı — yalnız klasik görüntü işleme, sinir ağı yok.
 
 - Morfoloji, Hough doğruları, çeyrek yay kapı şablonu, watershed
-- Ayrılmış test kümesinde bir kez ölçüldü: duvar IoU 0.913, kapı F1 0.904
-- Oda F1 0.770 — yalnız etiketlemede ayrılan, arasında duvar olmayan odaları bulamıyor
+- Ayrılmış test kümesinde bir kez ölçüldü: duvar IoU 0,913, kapı F1 0,904
+- Oda F1 0,770 — yalnız etiketlemede ayrılan, arasında duvar olmayan odaları bulamıyor
 
 </td>
 </tr>
@@ -42,12 +42,12 @@ Raster kat planından duvar, kapı, pencere, oda ve oda–kapı grafı — yaln�
 <td width="50%" valign="top">
 
 **⚙️ [payflow](https://github.com/Byomer1021/payflow)**
-Abonelik faturalandırması için bir programlama dili. Elle yazılmış lexer, özyinelemeli inişli ayrıştırıcı, tip denetleyicisi ve yorumlayıcı — saf Python, sıfır bağımlılık.
+Abonelik faturalandırması için bir programlama dili. Elle yazılmış lexer, özyinelemeli inişli ayrıştırıcı, tip denetleyicisi ve yorumlayıcı, saf Python, sıfır bağımlılık.
 
-- Para birimi tipin içinde: `9.99 USD + 2.50 EUR` derlenmiyor
+- Tip denetleyicisinden geçen program tip hatasıyla yarıda kalmıyor. 20.000 rastgele programda sınandı, ders sürümünde geçenlerin 2.185'i bozuluyordu
+- Para birimi tipin içinde, fonksiyondan geçerken de: `9.99 USD + 2.50 EUR` derlenmiyor
 - `split` operatörü, her adımda bankacı yuvarlaması
-- [Tarayıcıda çalışıyor](https://omercanatli.com/projects/payflow/) — Pyodide ile, gerçek yorumlayıcı
-- 50 test
+- [Tarayıcıda çalışıyor](https://omercanatli.com/projects/payflow/), Pyodide ile, gerçek yorumlayıcı
 
 </td>
 <td width="50%" valign="top">
@@ -66,10 +66,11 @@ Assembly ile yazılmış bir MIPS programı ve onu çalıştırmak için kapıla
 <td width="50%" valign="top">
 
 **🚗 [otonomarac](https://github.com/Byomer1021/otonomarac)**
-Tek ileri bakan kameradan sürüş sahnesi algısı ve canlı kuşbakışı harita.
+Tek ileri bakan kameradan sürüş sahnesi algısı ve kuşbakışı harita, KITTI'nin lazeriyle karşılaştırılmış.
 
-- Tespit (YOLO), takip (ByteTrack), tek kameradan derinlik (Depth Anything V2)
-- Sürülebilir alan segmentasyonu, zemin düzlemi homografisi, çarpışmaya kalan süre
+- Görülmemiş on sürüşte 348 araç: mesafede ortanca hata %6,8, çarpışmaya kalan sürelerin %69'u gerçeğin beşte biri içinde
+- Mesafe aracın boyundan, süre kutunun büyümesinden çıkıyor. Ekran kartı gerekmiyor
+- Gece hâlâ kullanılamaz
 - [Hugging Face Spaces'te canlı demo](https://huggingface.co/spaces/byomer1021/otonomarac)
 
 </td>
@@ -78,9 +79,9 @@ Tek ileri bakan kameradan sürüş sahnesi algısı ve canlı kuşbakışı hari
 **🅿️ [plakatanima](https://github.com/Byomer1021/plakatanima)**
 Türk plakası tanıma, uçtan uca ölçülmüş.
 
-- 34 plakanın 18'i tam otomatik okunuyor — sayının ikisini de yazıyorum
-- 272 etiketli gerçek plakaya göre kalibre edilmiş sentetik üreteç
-- C++'ta kısıtlı beam search, T4'te TensorRT FP16 (24.7×)
+- 272 gerçek plakanın 155 tanesi yardım almadan okunuyor, her birini onu hiç görmemiş modeller okudu
+- Köşeleri insan işaretlerse 184, yani köşe modelinin bedeli 29 plaka
+- Gerçek plakalara göre ayarlanmış sentetik üreteç, C++'ta kısıtlı beam search, T4'te TensorRT FP16 (24,7×)
 
 </td>
 </tr>
@@ -88,21 +89,21 @@ Türk plakası tanıma, uçtan uca ölçülmüş.
 <td width="50%" valign="top">
 
 **🚦 [trafikisaret](https://github.com/Byomer1021/trafikisaret)**
-Kendi dashcam kayıtlarımdan sıfırdan etiketlediğim Türk trafik işareti veri seti ve üzerinde eğitilmiş iki aşamalı model.
+Türkiye yollarından bir trafik levhası veri seti ve onunla eğitilmiş iki aşamalı tanıyıcı.
 
-- 787 karede elle etiketlenmiş 717 kutu — gündüz, yağmur, gece
-- Sınıf-bağımsız dedektör + 14 sınıflı sınıflandırıcı, test duyarlığı 0.953
-- Gece performansı zayıf ve demoda bilerek duruyor
+- 788 karede 1018 levha: gündüz, yağmur, gece
+- Görülmemiş karelerde levhayı bulma AP50 0,916, 28 sınıfta adların %91'i doğru
+- İlk sürümde levhaların üçte biri etiketsizmiş. Modelden önce etiketler düzeltildi
 
 </td>
 <td width="50%" valign="top">
 
 **🗽 [smart-city-traffic-analysis](https://github.com/Byomer1021/smart-city-traffic-analysis)**
-38,3 milyon New York taksi yolculuğu tek bir graph olarak.
+2023'te kayda geçen bütün New York taksi, Uber ve Lyft yolculukları tek bir graph: 271,6 milyon yolculuk.
 
-- PageRank, Louvain toplulukları, düğüm çıkarma simülasyonu
-- JFK çıkınca ağ tek parçadan **on altı** parçaya bölünüyor
-- PySpark + GraphFrames, tüm pipeline 40.7 sn
+- Bir bölge kapanırsa yük nereye gider? İlk sırada JFK, ardından LaGuardia
+- İlk sürüm yalnız sarı taksileri saymıştı. Beş ana bulgusunun hiçbiri bütün veriyle ayakta kalmadı, README ikisini yan yana yazıyor
+- Pandas ve Spark aynı tabloyu kuruyor, yayımlanan her sayı testlerde yeniden hesaplanıyor
 
 </td>
 </tr>
