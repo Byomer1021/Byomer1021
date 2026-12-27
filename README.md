@@ -53,12 +53,12 @@ Abonelik faturalandırması için bir programlama dili. Elle yazılmış lexer, 
 <td width="50%" valign="top">
 
 **🖥️ [cse331-computer-organization](https://github.com/Byomer1021/cse331-computer-organization)**
-Assembly ile yazılmış bir MIPS programı ve onu çalıştırmak için kapılardan kurulmuş işlemci.
+MIPS assembly ile yazılmış bir program ve onu değiştirmeden çalıştıran, Verilog ile yazılmış işlemci.
 
-- Tek çevrimli MIPS32 işlemci, 36 tamsayı komutu
-- Kapı seviyesi datapath: 32-bit toplayıcı = 32 zincirli tam toplayıcı
-- Sıralı çarpan (FSMD)
-- 370 kendi kendini denetleyen kontrol
+- Tek çevrimli MIPS32 işlemci, 43 komut. 300 rastgele program MARS simülatöründekiyle aynı bitiyor
+- İşlemcinin, kapılardan kurulan datapath'in ve çarpanın her girdide tarifine uyduğu kanıtlı (Yosys, ABC, Bitwuzla)
+- Bilerek konan 32 hatanın ilk sürümün testleri 7'sini, kanıtlar 32'sini fark etti
+- FPGA hızları hesap, gerçek kartta denenmedi
 
 </td>
 </tr>
